@@ -1,0 +1,1 @@
+Soundscapy is designed to work with survey data collected according to Method A of ISO 12913-2 (i.e. the Swedish Soundscape Quality Protocol). 
